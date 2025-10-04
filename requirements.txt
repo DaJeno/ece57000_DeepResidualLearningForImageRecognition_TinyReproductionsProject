@@ -1,0 +1,12 @@
+# PyTorch and torchvision
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Scientific computing
+numpy>=1.21.0
+
+# Optional: Progress bars
+tqdm>=4.64.0
